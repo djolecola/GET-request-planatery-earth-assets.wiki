@@ -1005,4 +1005,4 @@ curl --location 'https://api.nasa.gov/planetary/earth/assets?lat=45&lon=152&date
 - Assert that dim 100 and dim 40 have different `url` (postman/tests)
 - Assert that dim 100 and dim 40 have the same `id` (postman/tests)
 
-![Screenshot 2024-05-13 at 13.44.54.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/08ac024c-26bb-4b0c-9c2d-ad93afb8a5fd/Screenshot_2024-05-13_at_13.44.54.png)
+![Screenshot 2024-05-13 at 13 44 54](https://github.com/djolecola/GET-request-planatery-earth-assets/assets/61142367/f11ee9cb-7d81-450b-a478-00842902f814)
