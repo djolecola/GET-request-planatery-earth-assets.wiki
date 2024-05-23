@@ -12,11 +12,19 @@ it is a good practice to wrap all variables in variables
 
 - **Positive tests**
         
+[Assets - Possitive path.postman_test_run.json](https://github.com/djolecola/GET-request-planatery-earth-assets/files/15418814/Assets.-.Possitive.path.postman_test_run.json)
+[Assets - Possitive path.postman_collection.json](https://github.com/djolecola/GET-request-planatery-earth-assets/files/15418815/Assets.-.Possitive.path.postman_collection.json)
+
 - **Negative tests**
         
+[Assets - Negative path.postman_test_run.json](https://github.com/djolecola/GET-request-planatery-earth-assets/files/15418811/Assets.-.Negative.path.postman_test_run.json)
+[Assets - Negative path.postman_collection.json](https://github.com/djolecola/GET-request-planatery-earth-assets/files/15418812/Assets.-.Negative.path.postman_collection.json)
+
 - **Environmental variables**
     
     
+[Nasa Open APIs.postman_environment.json](https://github.com/djolecola/GET-request-planatery-earth-assets/files/15418818/Nasa.Open.APIs.postman_environment.json)
+
 
 **Precondition | Before testing**: 
 
