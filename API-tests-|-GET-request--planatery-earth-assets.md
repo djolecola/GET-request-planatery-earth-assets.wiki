@@ -11,24 +11,11 @@ it is a good practice to wrap all variables in variables
 **POSTMAN collection & env variables:**
 
 - **Positive tests**
-    
-    [[Assets - Possitive path.postman_collection.json](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/69c474d8-7c0c-4f1c-ab7a-2534cecdf205/Assets_-_Possitive_path.postman_collection.json)](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/69c474d8-7c0c-4f1c-ab7a-2534cecdf205/Assets_-_Possitive_path.postman_collection.json)
-    
-    - Test run ✅
-        
-        [[Assets - Possitive path.postman_test_run.json](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/629dc6a5-0233-4b90-89cc-c95442dc26eb/Assets_-_Possitive_path.postman_test_run.json)](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/629dc6a5-0233-4b90-89cc-c95442dc26eb/Assets_-_Possitive_path.postman_test_run.json)
         
 - **Negative tests**
-    
-    [[Assets - Negative path.postman_collection.json](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/3755542a-ef6f-4e05-a049-7587609e845c/Assets_-_Negative_path.postman_collection.json)](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/3755542a-ef6f-4e05-a049-7587609e845c/Assets_-_Negative_path.postman_collection.json)
-    
-    - Test run ✅
-        
-        [[Assets - Negative path.postman_test_run.json](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/a907a5e8-5641-4228-9bd7-18bc76c5a06e/Assets_-_Negative_path.postman_test_run.json)](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/a907a5e8-5641-4228-9bd7-18bc76c5a06e/Assets_-_Negative_path.postman_test_run.json)
         
 - **Environmental variables**
     
-    [[Nasa Open APIs.postman_environment.json](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/6ff49c55-a837-4462-9ea1-3a344e27cef3/Nasa_Open_APIs.postman_environment.json)](https://prod-files-secure.s3.us-west-2.amazonaws.com/a4f7c687-db5d-4419-9a12-eadc77c446f6/6ff49c55-a837-4462-9ea1-3a344e27cef3/Nasa_Open_APIs.postman_environment.json)
     
 
 **Precondition | Before testing**: 
@@ -808,7 +795,7 @@ curl --location 'https://api.nasa.gov/planetary/earth/assets?lat=29.78&lon=-95.3
 - JSON format
 - All keys have values
 
-## ❌Get Assets - with NULL values for: cloud_score, dataset, address
+## Get Assets - with NULL values for: cloud_score, dataset, address
 
 **Given** that I am authorised Nasa user  
 
